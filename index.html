@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Digital | Web Design Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="#home" class="logo">ACADEMIA.</a>
+        <div class="nav-links">
+            <a href="#about">Our Story</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Our Work</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <p style="color: #c5a059; font-weight: 800; letter-spacing: 3px; margin-bottom: 15px; font-size: 12px;">UNIVERSITY PROJECT • 2024</p>
+        <h1>We Build<br>Websites.</h1>
+        <p>We create simple and beautiful websites that help your business grow online. We focus on making things look great and work perfectly for everyone.</p>
+        <div>
+            <a href="#projects" class="btn">OUR WORK &rarr;</a>
+        </div>
+    </section>
+
+    <!-- OUR STORY -->
+    <section id="about">
+        <div class="story-container">
+            <div class="story-text">
+                <p style="color: #c5a059; font-weight: bold; margin-bottom: 10px; font-size: 14px;">ABOUT THE STUDIO</p>
+                <h2 class="section-title">A Simple <span>Our Story.</span></h2>
+                <p>We are a group of students who love making websites. We believe that a good website should be easy for everyone to use. Our goal is to make the internet a more beautiful place, one page at a time.</p>
+                <p style="margin-top: 20px; color: #949494;">We work hard to make sure our code is clean and our designs are modern. We help small businesses and new ideas get online quickly and easily without any stress.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card"><h3>100%</h3><p>Safe Code</p></div>
+                <div class="stat-card"><h3>Fast</h3><p>Loading</p></div>
+                <div class="stat-card"><h3>Many</h3><p>Clients</p></div>
+                <div class="stat-card"><h3>24/7</h3><p>Support</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" style="background-color: #0d0f10;">
+        <div class="section-header" style="text-align: center; margin: 0 auto 60px;">
+            <p style="color: #c5a059; font-weight: bold; margin-bottom: 10px;">EXPERTISE</p>
+            <h2 class="section-title">Our Simple <span>Solutions.</span></h2>
+            <p style="color: #949494;">We provide everything you need to build a strong presence on the web.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-box">
+                <h4>Website Design</h4>
+                <p>We make your website look pretty and easy for people to find exactly what they need quickly.</p>
+            </div>
+            <div class="service-box">
+                <h4>Web Building</h4>
+                <p>We build websites that are very fast and work perfectly on all mobile phones and computers.</p>
+            </div>
+            <div class="service-box">
+                <h4>Graphic Design</h4>
+                <p>We create logos and pictures that help people remember your business and stand out from the rest.</p>
+            </div>
+            <div class="service-box">
+                <h4>Online Shops</h4>
+                <p>We build easy shops where you can sell your products to customers all over the world safely.</p>
+            </div>
+            <div class="service-box">
+                <h4>Mobile Apps</h4>
+                <p>We make apps for your phone that are fun to use and very helpful for your daily activities.</p>
+            </div>
+            <div class="service-box">
+                <h4>Google Search</h4>
+                <p>We help your website show up on Google so more people can find your business easily.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+        <div class="section-header">
+            <p style="color: #c5a059; font-weight: bold; margin-bottom: 10px;">PORTFOLIO</p>
+            <h2 class="section-title">See What <span>We Made.</span></h2>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card" style="background-image: url('assets/pro1.jpg');">
+                <div class="project-overlay">
+                    <p style="color: white; font-size: 12px; margin-bottom: 5px;">MOBILE APP</p>
+                    <h3>Money App</h3>
+                    <p style="color: #ddd;">Easy way to check your cash and pay bills.</p>
+                </div>
+            </div>
+            <div class="project-card" style="background-image: url('assets/pro2.jpg');">
+                <div class="project-overlay">
+                    <p style="color: white; font-size: 12px; margin-bottom: 5px;">E-COMMERCE</p>
+                    <h3>Clothes Hub</h3>
+                    <p style="color: #ddd;">Shop the latest fashion trends online.</p>
+                </div>
+            </div>
+            <div class="project-card" style="background-image: url('assets/pro3.jpg');">
+                <div class="project-overlay">
+                    <p style="color: white; font-size: 12px; margin-bottom: 5px;">WEB TOOL</p>
+                    <h3>Task Tool</h3>
+                    <p style="color: #ddd;">A simple planner for busy business teams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="contact-container">
+            <div class="contact-info">
+                <p style="color: #c5a059; font-weight: bold; margin-bottom: 10px;">HIRE US</p>
+                <h2 class="section-title">Let's Work <span>Together.</span></h2>
+                <p>Do you have a big idea? Send us a message and we will talk to you very soon about your project.</p>
+                <div style="margin-top: 40px;">
+                    <p style="margin-bottom: 10px;"><strong>OFFICE</strong><br>Science Building, Room 101</p>
+                    <p><strong>EMAIL</strong><br>hello@academia.studio</p>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form onsubmit="event.preventDefault();">
+                    <input type="text" placeholder="YOUR FULL NAME" required>
+                    <input type="email" placeholder="YOUR EMAIL ADDRESS" required>
+                    <select required>
+                        <option value="" disabled selected>CHOOSE A SERVICE</option>
+                        <option value="DESIGN">WEBSITE DESIGN</option>
+                        <option value="BUILDING">WEBSITE BUILDING</option>
+                        <option value="LOGO">LOGO DESIGN</option>
+                    </select>
+                    <textarea rows="4" placeholder="HOW CAN WE HELP YOU?"></textarea>
+                    <button type="submit">SEND MESSAGE</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-logo">ACADEMIA</div>
+        <p>&copy; 2024 ACADEMIA DIGITAL STUDIO. This is a project for our university class.</p>
+    </footer>
+
+</body>
+</html>

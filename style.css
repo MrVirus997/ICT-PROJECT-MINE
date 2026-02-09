@@ -1,0 +1,291 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+
+        body {
+            background-color: #0a0b0c;
+            color: #f0f0f0;
+            line-height: 1.6;
+            scroll-behavior: smooth;
+        }
+        
+        html{
+            scroll-behavior: smooth;
+        }
+
+        /* --- NAVIGATION --- */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: rgba(15, 17, 19, 0.9);
+            backdrop-filter: blur(15px); /* Smooth glass effect */
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 900;
+            color: #c5a059;
+            text-decoration: none;
+            letter-spacing: 4px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 30px;
+            font-size: 13px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #c5a059;
+        }
+
+        /* --- SECTIONS --- */
+        section {
+            padding: 120px 10%;
+            border-bottom: 1px solid #1a1d21;
+        }
+
+        .section-header {
+            max-width: 700px;
+            margin-bottom: 60px;
+        }
+
+        .section-title {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            line-height: 1.1;
+        }
+
+        .section-title span {
+            color: #c5a059;
+        }
+
+        .btn {
+            background-color: #c5a059;
+            color: black;
+            padding: 18px 40px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+            border-radius: 2px;
+            transition: 0.3s;
+            border: 1px solid #c5a059;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: #c5a059;
+        }
+
+        /* --- HERO --- */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            background: linear-gradient(to right, rgba(0,0,0,0.9), rgba(0,0,0,0.4)), url('assets/bg.jpg');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero h1 {
+            font-size: clamp(40px, 8vw, 90px);
+            margin-bottom: 20px;
+            line-height: 1;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 600px;
+            color: #949494;
+        }
+
+        /* --- OUR STORY & STATS --- */
+        .story-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .stat-card {
+            background-color: #141618;
+            padding: 40px;
+            text-align: center;
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            border-radius: 4px;
+        }
+
+        .stat-card h3 {
+            font-size: 42px;
+            color: #c5a059;
+            margin-bottom: 5px;
+        }
+
+        /* --- SERVICES --- */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .service-box {
+            background-color: #141618;
+            padding: 50px;
+            border: 1px solid transparent;
+            transition: 0.4s;
+        }
+
+        .service-box:hover {
+            border-color: #c5a059;
+            transform: translateY(-10px);
+        }
+
+        .service-box h4 {
+            color: #c5a059;
+            margin-bottom: 15px;
+            font-size: 22px;
+            text-transform: uppercase;
+        }
+
+        /* --- PROJECTS --- */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            height: 450px;
+            position: relative;
+            background-size: cover;
+            background-position: center;
+            overflow: hidden;
+            border-radius: 4px;
+        }
+
+        .project-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            transition: 0.4s;
+        }
+
+        .project-card:hover .project-overlay {
+            background: rgba(197, 160, 89, 0.7);
+        }
+
+        .project-overlay h3 {
+            font-size: 24px;
+            color: white;
+            text-transform: uppercase;
+        }
+
+        /* --- CONTACT --- */
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1.2fr;
+            gap: 100px;
+        }
+
+        .contact-form {
+            background-color: #141618;
+            padding: 50px;
+            border-radius: 4px;
+        }
+
+        input, textarea, select {
+            width: 100%;
+            padding: 15px 0;
+            margin-bottom: 25px;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid #333;
+            color: white;
+            font-size: 16px;
+            outline: none;
+            appearance: none; /* Removes default arrows in some browsers to custom style */
+        }
+
+        /* Specifically for selection dropdown to make it legible and pretty */
+        select {
+            cursor: pointer;
+        }
+
+        select option {
+            background-color: #141618; /* Matches the form background */
+            color: #f0f0f0;
+            padding: 10px;
+        }
+
+        input:focus, textarea:focus, select:focus {
+            border-color: #c5a059;
+        }
+
+        button {
+            width: 100%;
+            padding: 20px;
+            background-color: #c5a059;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            padding: 80px 10%;
+            text-align: center;
+            background-color: #050607;
+            border-top: 1px solid #1a1d21;
+        }
+
+        .footer-logo {
+            font-size: 40px;
+            font-weight: 900;
+            color: #c5a059;
+            opacity: 0.1;
+            letter-spacing: 15px;
+            margin-bottom: 30px;
+        }
+
+        /* --- MOBILE RESPONSIVE --- */
+        @media (max-width: 900px) {
+            .story-container, .contact-container { grid-template-columns: 1fr; gap: 50px; }
+            .hero h1 { font-size: 50px; }
+            section { padding: 80px 5%; }
+            .nav-links { display: none; }
+        }
